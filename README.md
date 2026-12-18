@@ -1,5 +1,5 @@
 ## Bifrost MCP
-This MCP server provides the client model tooling for Bifrost. This gives the it an environment it can more naturally see and interact with, which should lead to better results with less usage.
+This MCP server provides the client model tooling for Bifrost. This gives the model an environment it can more naturally see and interact with, which should lead to better results with less usage.
 
 - **Does this interfere with Maya's native MCP?** No, both can run and be connected to a chat at the same time.
 - **Can this be used for non-Bifrost tasks?** Yes, though there's no tooling for Maya generally, so it will be through plain python snippets. As of writing this, Maya's MCP is pretty bar bones, so I'd expect comparable results.
